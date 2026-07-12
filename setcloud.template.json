@@ -11,5 +11,5 @@
     "branch": "main",
     "healthCheckPath": "/health"
   },
-  "documentation": "https://docs.setcloud.com/docs/templates/node-api"
+  "documentation": "https://docs.setcloud.com/docs/deployments/template-node-api"
 }
