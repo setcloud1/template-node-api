@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "slug": "node-api",
+  "kind": "project",
+  "language": "JavaScript",
+  "framework": "Node.js",
+  "license": "MIT",
+  "default": {
+    "runtime": "container",
+    "deploymentType": "service",
+    "branch": "main",
+    "healthCheckPath": "/health"
+  },
+  "documentation": "https://docs.setcloud.com/docs/templates/node-api"
+}
